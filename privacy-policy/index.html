@@ -194,12 +194,12 @@
 <a aria-label="Call Sun City Pro Plumbing" class="deskfab" href="tel:+17049511635">☎</a>
 <script>
 document.querySelectorAll('.faqq').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var item = btn.closest('.faqitem');
-    var wasOpen = item.classList.contains('open');
-    document.querySelectorAll('.faqitem.open').forEach(function(i){ i.classList.remove('open'); });
-    if(!wasOpen){ item.classList.add('open'); }
-  });
+ btn.addEventListener('click', function(){
+ var item = btn.closest('.faqitem');
+ var wasOpen = item.classList.contains('open');
+ document.querySelectorAll('.faqitem.open').forEach(function(i){ i.classList.remove('open'); });
+ if(!wasOpen){ item.classList.add('open'); }
+ });
 });
 </script>
 </body>
