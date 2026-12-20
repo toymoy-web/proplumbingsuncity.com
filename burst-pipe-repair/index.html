@@ -10,7 +10,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Burst Pipe Repair in Sun City, AZ | 24/7" property="og:title"/>
 <meta content="Burst pipe flooding your Sun City home? We respond 24/7 to stop the water and repair the pipe Call (704) 951-1635." property="og:description"/>
@@ -139,6 +139,26 @@
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){#sun-mobile-menu.open{background:#fff;color:#192d44;max-height:calc(100dvh - 230px);overflow:auto;overscroll-behavior:contain;position:relative;inset:auto;padding-block:14px 16px;box-sizing:border-box;z-index:70}#sun-mobile-menu.open a:not(.btn){color:#192d44}}@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}.viewport-closing-call{box-sizing:border-box;margin:1.5rem 0 1rem;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid #bac9d3;border-radius:.65rem;background:#edf3f7;color:#1d3444}.viewport-closing-call p{margin:0 0 .8rem;color:inherit}.viewport-closing-call a{display:inline-flex;min-height:44px;align-items:center;box-sizing:border-box;padding:.6rem .9rem;border-radius:.4rem;background:#1c3b58;color:white!important;font-weight:700;text-decoration:none}</style>
+<style id="final-card-spacing">#body-dispatch[data-card-final]{box-sizing:border-box;margin-block:clamp(1.15rem,1.5vw,1.32rem)!important}[data-final-prev]{padding-block-end:10px!important;margin-block-end:0!important}[data-final-prev]>:last-child,[data-final-prev]>:last-child>:last-child{margin-block-end:0!important}[data-final-shell]{padding-block-end:12px!important;margin-block-end:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -173,9 +193,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17049511635">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
+<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('sun-mobile-menu');this.setAttribute('aria-expanded',m.classList.toggle('open'))" aria-controls="sun-mobile-menu" data-menu-fit>☰</button>
 </div>
-<div class="mobile-menu">
+<div class="mobile-menu" id="sun-mobile-menu">
 <a href="/">Home</a>
 <div class="subhead">Top Services</div>
 <a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>
@@ -195,6 +215,7 @@
 <div class="wrap"><div class="hhead"><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> › Burst Pipe Repair</nav>
 <div class="kick">24/7 Burst Pipe Repair</div>
 <h1>Emergency Burst Pipe Repair in Sun City, AZ</h1>
+<p class="service-hero-intake">When you call, tell us where the pipe burst and whether water is still flowing.</p>
 <p class="lead">A burst pipe is one of the few plumbing problems where minutes matter, and it's exactly the kind of call we're built to handle any hour of the day or night.</p>
 <a class="btn mb-8" href="tel:+17049511635">☎ Call (704) 951-1635</a></div></div>
 </div>
@@ -208,13 +229,17 @@
 <ul>
 <li>Flat, Clear pricing</li>
 <li>AZ R</li>
-<li>Same-day service on most calls</li>
+<li>Ask dispatch about availability</li>
 <li>Sun City &amp; Maricopa County</li>
 </ul>
 <a class="sc-link" href="/water-line-repair-replacement/">Water line repair ›</a>
 </aside>
+
+
+
+
 <div class="mainflow">
-<section class="msec">
+<section class="msec" data-final-prev>
 <h2>What To Do Before We Arrive</h2>
 <div class="why">
 <div class="whycard"><h3>Shut Off The Main Water Valve</h3><p>Stops the flooding immediately while you wait for us.</p></div>
@@ -223,6 +248,12 @@
 <div class="whycard"><h3>Photograph The Damage</h3><p>Useful documentation if you file a homeowner's insurance claim.</p></div>
 </div>
 </section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-card-final><div class="body-dispatch-copy"><strong class="body-dispatch-label">Still dealing with a burst pipe?</strong><p class="body-dispatch-text">Tell us where it burst and whether the water to that line is off.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
+<h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
+<p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
+</section>
+
 <section class="msec">
 <h2>What We Repair</h2>
 <p>We repair burst copper, PEX, and galvanized pipe wherever it's located, inside a wall, under a slab, or in an attic or crawlspace.</p>
@@ -306,6 +337,7 @@
 <p class="mb-16">Shut off your main water valve, then call. We can be on the way within the hour.</p>
 <a class="btn" href="tel:+17049511635">☎ Call (704) 951-1635</a>
 </section>
+<section class="viewport-closing-call" data-service-close="true" aria-label="Closing service call"><p><strong>Still dealing with a burst pipe?</strong> Tell us where it burst and whether the water to that line is off.</p><a href="tel:+17049511635">Call (704) 951-1635</a></section>
 </div>
 </div></div>
 </main>

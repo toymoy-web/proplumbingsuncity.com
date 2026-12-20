@@ -10,7 +10,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Plumber in Sun City, AZ | 24/7 Plumbing" property="og:title"/>
 <meta content="Burst pipe or no hot water in Sun City? We diagnose fast and give you an True 24/7 service." property="og:description"/>
@@ -249,6 +249,13 @@
     }
   ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){#sun-mobile-menu.open{background:#fff;color:#192d44;max-height:calc(100dvh - 230px);overflow:auto;overscroll-behavior:contain;position:relative;inset:auto;padding-block:14px 16px;box-sizing:border-box;z-index:70}#sun-mobile-menu.open a:not(.btn){color:#192d44}}@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -283,9 +290,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17049511635">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
+<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('sun-mobile-menu');this.setAttribute('aria-expanded',m.classList.toggle('open'))" aria-controls="sun-mobile-menu" data-menu-fit>☰</button>
 </div>
-<div class="mobile-menu">
+<div class="mobile-menu" id="sun-mobile-menu">
 <a href="/">Home</a>
 <div class="subhead">Top Services</div>
 <a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>
@@ -322,6 +329,8 @@
 </ul>
 <a class="sc-link" href="/plumbing-services/">All plumbing services ›</a>
 </aside>
+
+
 <div class="mainflow">
 <section class="msec">
 <h2>What We Handle In Sun City</h2>
@@ -334,6 +343,11 @@
 <a class="svcrow" href="/repiping-whole-home-pipe-replacement/"><div class="ic">🏠</div><div><h3>Repiping &amp; Whole-Home Pipe Replacement</h3><p>For homes still running on original galvanized supply lines.</p></div></a>
 </div>
 </section>
+<section class="leadsmart-intake" id="leadsmart-intake-e0" aria-labelledby="leadsmart-intake-e0-title">
+<h2 id="leadsmart-intake-e0-title">Calling at night, on weekends or on holidays</h2>
+<p>Call for a burst pipe, active leak, sewage backup or whole-home loss of water. Give the ZIP and say whether you need a same-day visit, an after-hours plumber or dispatch on a weekend or holiday. The call helps establish what can be scheduled for that address; it is not an arrival-time promise.</p>
+</section>
+
 <section class="msec">
 <h2>Emergency Plumbing Situations We Handle At Any Hour</h2>
 <div class="svclist">

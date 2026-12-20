@@ -10,7 +10,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="article" property="og:type"/>
 <meta content="Sun City vs Sun City West: Plumbing Differences" property="og:title"/>
 <meta content="How plumbing, pipe age and water differ between Sun City and Sun City West, AZ, and what to know before buying or servicing a home in either." property="og:description"/>
@@ -133,6 +133,7 @@
   ]
 }
 </script>
+<style id="service-viewport-polish">@media(max-width:900px){#sun-mobile-menu.open{background:#fff;color:#192d44;max-height:calc(100dvh - 230px);overflow:auto;overscroll-behavior:contain;position:relative;inset:auto;padding-block:14px 16px;box-sizing:border-box;z-index:70}#sun-mobile-menu.open a:not(.btn){color:#192d44}}@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -167,9 +168,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17049511635">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
+<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('sun-mobile-menu');this.setAttribute('aria-expanded',m.classList.toggle('open'))" aria-controls="sun-mobile-menu" data-menu-fit>☰</button>
 </div>
-<div class="mobile-menu">
+<div class="mobile-menu" id="sun-mobile-menu">
 <a href="/">Home</a>
 <div class="subhead">Top Services</div>
 <a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>

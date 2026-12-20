@@ -10,7 +10,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Water Line Repair in Sun City, AZ | 24/7" property="og:title"/>
 <meta content="Water surfacing in the yard, no water at the house or a meter that will not stop? We repair and replace water service lines 24/7. Call (704) 951-1635." property="og:description"/>
@@ -147,6 +147,25 @@
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){#sun-mobile-menu.open{background:#fff;color:#192d44;max-height:calc(100dvh - 230px);overflow:auto;overscroll-behavior:contain;position:relative;inset:auto;padding-block:14px 16px;box-sizing:border-box;z-index:70}#sun-mobile-menu.open a:not(.btn){color:#192d44}}@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}.viewport-closing-call{box-sizing:border-box;margin:1.5rem 0 1rem;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid #bac9d3;border-radius:.65rem;background:#edf3f7;color:#1d3444}.viewport-closing-call p{margin:0 0 .8rem;color:inherit}.viewport-closing-call a{display:inline-flex;min-height:44px;align-items:center;box-sizing:border-box;padding:.6rem .9rem;border-radius:.4rem;background:#1c3b58;color:white!important;font-weight:700;text-decoration:none}#body-dispatch[data-card-fit]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1.08rem,1.45vw,1.28rem)!important}[data-card-prev]{padding-block-end:.65rem!important;margin-block-end:0!important}[data-card-prev]>:last-child,[data-card-prev]>:last-child>:last-child{margin-block-end:0!important}[data-card-next]{padding-block-start:.65rem!important;margin-block-start:0!important}[data-card-next]>:first-child{margin-block-start:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -181,9 +200,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17049511635">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
+<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('sun-mobile-menu');this.setAttribute('aria-expanded',m.classList.toggle('open'))" aria-controls="sun-mobile-menu" data-menu-fit>☰</button>
 </div>
-<div class="mobile-menu">
+<div class="mobile-menu" id="sun-mobile-menu">
 <a href="/">Home</a>
 <div class="subhead">Top Services</div>
 <a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>
@@ -203,6 +222,7 @@
 <div class="wrap"><div class="hhead"><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> › Water Line Repair &amp; Replacement</nav>
 <div class="kick">24/7 Water Line Response</div>
 <h1>Emergency Water Line Repair &amp; Replacement in Sun City, AZ</h1>
+<p class="service-hero-intake">When you call, tell us when the pressure dropped and whether you see wet ground along the water line.</p>
 <p class="lead">The line running from your water meter to your house is a different repair than an inside-the-home leak, and it's a common point of failure on Sun City's original service connections.</p>
 <a class="btn mb-8" href="tel:+17049511635">☎ Call (704) 951-1635</a></div></div>
 </div>
@@ -216,17 +236,40 @@
 <ul>
 <li>Flat, Clear pricing</li>
 <li>AZ R</li>
-<li>Same-day service on most calls</li>
+<li>Ask dispatch about availability</li>
 <li>Sun City &amp; Maricopa County</li>
 </ul>
 <a class="sc-link" href="/leak-detection/">Leak detection ›</a>
 </aside>
+
+
+
+
+
+
+
+
 <div class="mainflow">
 <section class="msec">
 <h2>Why This Line Fails More Often Here</h2>
 <p>The service line between the meter and the house sits outside the slab, directly in the caliche soil that shifts with Arizona's seasonal temperature swings, which puts real stress on an aging line's joints and connection points.</p>
 <p>A number of Sun City's original service lines are galvanized steel from the same era as the rest of the home's plumbing, and they're subject to the same corrosion timeline.</p>
 </section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-card-fit><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title" data-card-next>
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+<section class="leadsmart-intake" id="leadsmart-intake-w0" aria-labelledby="leadsmart-intake-w0-title">
+<h2 id="leadsmart-intake-w0-title">Water service line installation or replacement</h2>
+<p>Say whether you need a new water service, have a failed line or need suspected lead material identified. Note where the meter and house shutoff are if known. Trenchless work and open excavation have different access requirements; some work at the meter or public connection may be the utility&#x27;s responsibility.</p>
+</section>
+<section class="leadsmart-intake" id="leadsmart-intake-w1" aria-labelledby="leadsmart-intake-w1-title">
+<h2 id="leadsmart-intake-w1-title">Water pressure regulator replacement and shutoff valves</h2>
+<p>For a pressure regulator replacement, say whether pressure changed at one fixture or throughout the home. For a new shutoff valve or one that will not close, describe where it sits compared with the meter. A regulator and a shutoff have different jobs; a pressure reading can help the plumber sort them out.</p>
+<p>Watts and Cash Acme are examples of pressure regulator brands. If a regulator is already installed and its label is visible, say what you see and whether the pressure changed at one fixture or everywhere.</p>
+</section>
+
 <section class="msec">
 <h2>Signs Your Service Line Needs Attention</h2>
 <p>A soggy or unusually green patch of yard between the meter and the house, with no sprinkler explanation, is a classic sign of a service line leak.</p>
@@ -318,6 +361,7 @@
 <p class="mb-16">That often points to the service line. Call for a diagnosis.</p>
 <a class="btn" href="tel:+17049511635">☎ Call (704) 951-1635</a>
 </section>
+<section class="viewport-closing-call" data-service-close="true" aria-label="Closing service call"><p><strong>Want to talk through the plumbing problem?</strong> Tell us what is affected, when the problem started and the ZIP code for the job.</p><a href="tel:+17049511635">Call (704) 951-1635</a></section>
 </div>
 </div></div>
 </main>

@@ -10,7 +10,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Tankless Water Heater Service in Sun City, AZ" property="og:title"/>
 <meta content="Tankless water heater losing performance in Sun City? We descale, repair, and service tankless units built for hard water areas. Call (704) 951-1635." property="og:description"/>
@@ -145,6 +145,26 @@
     }
   ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){#sun-mobile-menu.open{background:#fff;color:#192d44;max-height:calc(100dvh - 230px);overflow:auto;overscroll-behavior:contain;position:relative;inset:auto;padding-block:14px 16px;box-sizing:border-box;z-index:70}#sun-mobile-menu.open a:not(.btn){color:#192d44}}@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}.viewport-closing-call{box-sizing:border-box;margin:1.5rem 0 1rem;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid #bac9d3;border-radius:.65rem;background:#edf3f7;color:#1d3444}.viewport-closing-call p{margin:0 0 .8rem;color:inherit}.viewport-closing-call a{display:inline-flex;min-height:44px;align-items:center;box-sizing:border-box;padding:.6rem .9rem;border-radius:.4rem;background:#1c3b58;color:white!important;font-weight:700;text-decoration:none}</style>
+<style id="final-card-spacing">#body-dispatch[data-card-final]{box-sizing:border-box;margin-block:clamp(1.15rem,1.5vw,1.32rem)!important}[data-final-prev]{padding-block-end:10px!important;margin-block-end:0!important}[data-final-prev]>:last-child,[data-final-prev]>:last-child>:last-child{margin-block-end:0!important}[data-final-shell]{padding-block-end:12px!important;margin-block-end:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -179,9 +199,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17049511635">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">☰</button>
+<button aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('sun-mobile-menu');this.setAttribute('aria-expanded',m.classList.toggle('open'))" aria-controls="sun-mobile-menu" data-menu-fit>☰</button>
 </div>
-<div class="mobile-menu">
+<div class="mobile-menu" id="sun-mobile-menu">
 <a href="/">Home</a>
 <div class="subhead">Top Services</div>
 <a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>
@@ -201,6 +221,7 @@
 <div class="wrap"><div class="hhead"><nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> › Tankless Water Heater Service</nav>
 <div class="kick">Tankless Service</div>
 <h1>Tankless Water Heater Service in Sun City, AZ</h1>
+<p class="service-hero-intake">When you call, tell us if you need an install, a flush or help with a unit that stopped working.</p>
 <p class="lead">A tankless water heater in the West Valley works harder than the same unit would in a softer-water market, and regular descaling is the single biggest factor in how long it actually lasts.</p>
 <a class="btn mb-8" href="tel:+17049511635">☎ Call (704) 951-1635</a></div></div>
 </div>
@@ -214,18 +235,36 @@
 <ul>
 <li>Flat, Clear pricing</li>
 <li>AZ R</li>
-<li>Same-day service on most calls</li>
+<li>Ask dispatch about availability</li>
 <li>Sun City &amp; Maricopa County</li>
 </ul>
 <a class="sc-link" href="/water-softener-installation-repair/">Water softeners ›</a>
 </aside>
+
+
+
+
+
+
 <div class="mainflow">
-<section class="msec">
+<section class="msec" data-final-prev>
 <h2>Signs Your Tankless Unit Needs Service</h2>
 <p>An error code, inconsistent water temperature, or a noticeable drop in flow rate are the most common signs a tankless unit needs descaling or repair.</p>
 <p>A unit that used to deliver instant hot water but now takes noticeably longer is often showing early scale buildup inside the heat exchanger.</p>
 <p>Unusual noise during operation, similar to what a scaling tank unit makes, is also a real sign worth having checked before it becomes a full failure.</p>
 </section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-card-final><div class="body-dispatch-copy"><strong class="body-dispatch-label">Calling about a tankless heater?</strong><p class="body-dispatch-text">Tell us if you need a flush, have an error code or are planning an installation.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-h1" aria-labelledby="leadsmart-intake-h1-title">
+<h2 id="leadsmart-intake-h1-title">Tankless installation, repair and flushing</h2>
+<p>For a tankless call, say whether this is a new installation, an error or loss of hot water, or a flush and descale. Have the fuel type and any display code ready. Note if only a distant tap is slow or the heater cuts out during use; those point to different checks.</p>
+<p>Rheem, Rinnai and Navien are examples of labels you might see. Give us the brand and the fuel type if you know them; the name alone does not decide which service fits.</p>
+</section>
+<section class="leadsmart-intake" id="leadsmart-intake-h3" aria-labelledby="leadsmart-intake-h3-title">
+<h2 id="leadsmart-intake-h3-title">Hot-water recirculation pumps</h2>
+<p>If a far bathroom takes longer than the kitchen to get hot water, report how long you wait and whether the system already has a recirculation pump. Adding, repairing and replacing a pump are different jobs. The heater and return-pipe layout determine which options fit.</p>
+<p>Grundfos and Taco are examples of hot-water recirculation pump brands. If a pump is already installed, mention the brand and where the pump sits when you call.</p>
+</section>
+
 <section class="msec">
 <h2>Why Tankless Units Need More Attention Here</h2>
 <p>Hard water scales the inside of a tankless heat exchanger faster than it scales a standard tank, since the water passes through a much narrower channel at higher temperatures. Manufacturers generally recommend descaling every 12 to 18 months in a hard water area like this one, compared to longer intervals in softer-water markets.</p>
@@ -318,6 +357,7 @@
 <p class="mb-16">Call to get it back to full performance before it fails outright.</p>
 <a class="btn" href="tel:+17049511635">☎ Call (704) 951-1635</a>
 </section>
+<section class="viewport-closing-call" data-service-close="true" aria-label="Closing service call"><p><strong>Calling about a tankless heater?</strong> Tell us if you need a flush, have an error code or are planning an installation.</p><a href="tel:+17049511635">Call (704) 951-1635</a></section>
 </div>
 </div></div>
 </main>
